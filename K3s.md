@@ -1,1 +1,1 @@
-## Debugging k3s
+## Troubleshooting k3s

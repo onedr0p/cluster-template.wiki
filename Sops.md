@@ -1,1 +1,1 @@
-## Debugging Sops
+## Troubleshooting Sops

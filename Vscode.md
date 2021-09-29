@@ -1,4 +1,4 @@
-## Integrating Vscode
+## Troubleshooting Vscode
 
 ### Sops extension
 
