@@ -1,4 +1,4 @@
-# Debugging Flux
+## Debugging Flux
 
 :round_pushpin: By defeault `kubectl` and `flux` will look at your `~/.kube/config` file for server and authentication information for querying the Kubernetes API. You can change this behavior by running `export KUBECONFIG=./kubeconfig` for your current shell session.
 
