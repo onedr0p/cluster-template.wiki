@@ -4,31 +4,31 @@
 
 Flux has a wide range of CLI options available be sure to run `flux --help` to view more!
 
-## Manually sync Flux with your Git repository
+### Manually sync Flux with your Git repository
 
 ```sh
 flux reconcile source git flux-system
 ```
 
-## Show the status of your `kustomization`s
+### Show the status of your `kustomization`s
 
 ```sh
 flux get kustomizations -A
 ```
 
-## Show the status of your `gitrepository`s
+### Show the status of your `gitrepository`s
 
 ```sh
 flux get sources git -A
 ```
 
-## Show the status of all your `helmrreleases`s
+### Show the status of all your `helmrreleases`s
 
 ```sh
 flux get helmrelease -A
 ```
 
-## Show the status of a single `helmrreleases`
+### Show the status of a single `helmrreleases`
 
 :round_pushpin: Notice the `Status` field
 
@@ -36,7 +36,7 @@ flux get helmrelease -A
 kubectl describe helmrelease metallb -n kube-system
 ```
 
-## Show the status of all your `helmrepository`s
+### Show the status of all your `helmrepository`s
 
 ```sh
 flux get sources helm -A
