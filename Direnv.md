@@ -1,6 +1,6 @@
 ## Integrating Direnv
 
-[direnv](https://direnv.net/) allows environment variables to be exported when you are `cd`'d into a certain directory.
+[direnv](https://direnv.net/) allows environment variables to be exported when you `cd` into a certain directory.
 
 ### Hook direnv into your shell
 
