@@ -22,13 +22,13 @@ flux get kustomizations -A
 flux get sources git -A
 ```
 
-### Show the status of all your `helmrreleases`s
+### Show the status of all your `helmreleases`s
 
 ```sh
 flux get helmrelease -A
 ```
 
-### Show the status of a single `helmrreleases`
+### Show the status of a single `helmrelease`s
 
 :round_pushpin: Notice the `Status` field
 
