@@ -1,1 +1,0 @@
-## Troubleshooting k3s
