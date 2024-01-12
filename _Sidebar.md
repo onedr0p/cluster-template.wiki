@@ -1,15 +1,10 @@
-## ⎈ Kubernetes ⎈
-* [Home](./Home)
-* Integrations
-  * [Direnv](./Direnv)
-  * [Github Workflows](./Github-Workflows)
-  * [Pre-commit](./Pre-commit)
-  * [Renovatebot](./Renovatebot)
-  * [VSCode](./Vscode)
-* Troubleshooting
-  * [Ansible](./Ansible)
-  * [Cloudflare](./Cloudflare)
-  * [Flux](./Flux)
-  * [k3s](./K3s)
-  * [Sops](./Sops)
-  * [Terraform](./Terraform)
+# ⎈ Kubernetes
+
+1. 💻 Workstation preparation
+    * [Tools](tools)
+2. 🔌 Machine preparation
+    * [k3s or k0s](./01-machine/k3s-or-k0s)
+3. ✏️ Bootstrap configuration
+4. ⛵ Choose your Kubernetes distribution
+     * [Setup k3s](./02-distribution/k3s)
+     * [Setup k0s](./02-distribution/k0s)
